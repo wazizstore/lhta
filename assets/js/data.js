@@ -1,5 +1,4 @@
 export const products = [
-  
   {
     id: 28,
     name: "jacket nike",
@@ -18,7 +17,7 @@ export const products = [
     showSizeGuide: true,
     inStock: true
   },
-{
+  {
     id: 101,
     name: "tracksuit jacket pantalon",
     price: "240",
@@ -39,4 +38,5 @@ export const products = [
     sizes: ["M", "L", "XL"],
     showSizeGuide: true,
     inStock: true
+  } // <-- hada howa li kan na9es
 ];
