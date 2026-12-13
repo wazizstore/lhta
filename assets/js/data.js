@@ -18,5 +18,25 @@ export const products = [
     showSizeGuide: true,
     inStock: true
   },
-
+{
+    id: 101,
+    name: "tracksuit jacket pantalon",
+    price: "240",
+    originalPrice: "289",
+    description: "سيت سبور عملي بجاكيط وبنطلون، متوفر بألوان مختلفة باش تختار الستايل اللي كيعجبك.",
+    images: [
+      "Gemini_Generated_Image_dpmowmdpmowmdpmo.webp",
+      "Gemini_Generated_Image_7w1eqh7w1eqh7w1e.webp",
+      "Gemini_Generated_Image_uznby3uznby3uznb.webp",
+      "Gemini_Generated_Image_iq77bjiq77bjiq77.webp",
+      "0528f83f40bff6a53600838a5e5ddd20 (3).webp",
+      "dc715322f6894f036d222d9d8e706e2e (3) (1).webp"
+    ],
+    colors: [
+      { name: "بني", class: "brown", inStock: true },
+      { name: "أسود", class: "black", inStock: true }
+    ],
+    sizes: ["M", "L", "XL"],
+    showSizeGuide: true,
+    inStock: true
 ];
